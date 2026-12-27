@@ -12,8 +12,8 @@ int main() {
     }
     int temp = 0;
 
-    for (int i = 0; i < n - 1; i++) {
-        for (int j = 0; j < n - i - 1; j++) {
+    for (int i = 0; i < n - 1; i++) { // n - 1 번 반복 마지막은 자동으로 제자리
+        for (int j = 0; j < n - i - 1; j++) { 
             if (arr[j] > arr[j + 1]) {
                 temp = arr[j];
                 arr[j] = arr[j + 1];
